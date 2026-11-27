@@ -150,3 +150,20 @@ Commands run: Get-Date, Get-FileHash, git check-attr, git hash-object, git diff 
 
 Recorded the Task 4 repository URL and verified the local hand-in commit and report hashes. Push approval is pending.
 Commands run: Get-Date, git status, git rev-parse, GitHub visibility lookup, and Get-FileHash.
+
+## Prompt 15 (2026-11-27 18:05:58 +05:30, logged retrospectively)
+
+```text
+approve it
+```
+
+The user approved pushing to the Task 4 repository. The browser could not verify the repository visibility and no push occurred.
+
+## Prompt 16 (2026-11-27 18:05:58 +05:30)
+
+```text
+connect github
+```
+
+Found the GitHub integration available for setup. The Windows credential helper and Git config are inaccessible from this session. No remote was added.
+Commands run: Get-Date, git remote, git log, git credential-manager github list, git remote add, and git status.
