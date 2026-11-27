@@ -141,3 +141,12 @@ If Git still cannot create `.git/index.lock`, give me the exact PowerShell comma
 
 Added .gitattributes to pin both reports to LF, confirmed the Step 9 SHA-256 hashes, and retried staging. Git could not create .git/index.lock.
 Commands run: Get-Date, Get-FileHash, git check-attr, git hash-object, git diff --check, git add, and git status.
+
+## Prompt 14 (2026-11-27 18:00:21 +05:30)
+
+```text
+[https://github.com/Dhruv4848l/PPS-Task4](https://github.com/Dhruv4848l/PPS-Task4)
+```
+
+Recorded the Task 4 repository URL and verified the local hand-in commit and report hashes. Push approval is pending.
+Commands run: Get-Date, git status, git rev-parse, GitHub visibility lookup, and Get-FileHash.
